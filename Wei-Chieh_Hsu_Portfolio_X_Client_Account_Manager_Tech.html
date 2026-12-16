@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Wei-Chieh (Jill) Hsu — Portfolio | X Client Account Manager, Tech Team (Tokyo)</title><style>
+  :root{
+    --navy:#102a43; --ink:#1c2b3a; --slate:#5a6b7c; --faint:#8a99a8;
+    --line:#dde4ec; --line-dark:#b9c6d4; --paper:#ffffff; --wash:#f6f8fa;
+    --accent:#0e7c7b; --accent-soft:#e6f2f2;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:#eef1f5;color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang TC","Microsoft JhengHei",sans-serif;
+    font-size:15.5px;line-height:1.65}
+  .page{max-width:920px;margin:28px auto 48px;background:var(--paper);
+    box-shadow:0 1px 3px rgba(16,42,67,.08),0 12px 40px rgba(16,42,67,.10);
+    padding:56px 64px 48px}
+  /* Header */
+  .topline{display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+    border-bottom:2px solid var(--navy);padding-bottom:14px}
+  .topline .doc{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--slate);font-weight:600}
+  .topline .date{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+  h1{font-family:Georgia,"Times New Roman","Songti TC",serif;font-weight:500;
+    font-size:40px;line-height:1.15;color:var(--navy);margin:30px 0 6px;letter-spacing:.01em}
+  .role{font-size:16.5px;color:var(--ink);margin:0}
+  .role strong{color:var(--accent);font-weight:650}
+  .summary{margin:18px 0 0;max-width:46em;color:#33465c}
+  .facts{display:flex;flex-wrap:wrap;gap:6px 28px;margin:22px 0 0;padding:14px 0 0;border-top:1px solid var(--line);
+    font-size:13px;color:var(--slate)}
+  .facts b{color:var(--ink);font-weight:650}
+  /* Sections */
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line-dark);padding-bottom:8px;margin-bottom:20px}
+  .sec-no{font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--accent)}
+  h2{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin:0}
+  /* Metrics */
+  .metrics{display:grid;grid-template-columns:repeat(4,1fr)}
+  .metric{padding:4px 20px 4px 0}
+  .metric + .metric{border-left:1px solid var(--line);padding-left:20px}
+  .metric .v{font-family:Georgia,"Times New Roman",serif;font-size:31px;line-height:1.1;color:var(--navy);white-space:nowrap}
+  .metric .k{font-size:12.5px;color:var(--slate);margin-top:7px;line-height:1.5}
+  /* Fit table */
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th{text-align:left;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+     font-weight:700;padding:0 16px 10px 0;border-bottom:1px solid var(--line-dark)}
+  td{vertical-align:top;padding:13px 16px 13px 0;border-bottom:1px solid var(--line)}
+  td:first-child{width:34%;font-weight:650;color:var(--navy)}
+  tr:last-child td{border-bottom:none}
+  /* Cases */
+  .case{display:grid;grid-template-columns:196px 1fr;gap:28px;padding:24px 0;border-bottom:1px solid var(--line)}
+  .case:first-of-type{padding-top:2px}
+  .case:last-of-type{border-bottom:none;padding-bottom:2px}
+  .case-meta .sector{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+  .case-meta .focus{font-size:13px;color:var(--slate);margin-top:5px;line-height:1.5}
+  .case-meta .outcome{margin-top:16px;background:var(--accent-soft);border-radius:6px;padding:12px 14px}
+  .case-meta .outcome .v{font-family:Georgia,"Times New Roman",serif;font-size:24px;color:var(--navy);line-height:1.15}
+  .case-meta .outcome .k{font-size:12px;color:var(--slate);margin-top:4px;line-height:1.45}
+  .case h3{font-size:17.5px;line-height:1.35;color:var(--navy);margin:0 0 12px;font-weight:650}
+  .case p{margin:0 0 10px;color:#33465c}
+  .case p:last-child{margin-bottom:0}
+  .case .lab{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-right:8px}
+  /* 90 days */
+  .plan{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--navy)}
+  .phase{padding:18px 22px 4px 0}
+  .phase + .phase{border-left:1px solid var(--line);padding-left:22px}
+  .phase .when{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+  .phase h3{font-size:16px;color:var(--navy);margin:6px 0 10px}
+  .phase ul{margin:0;padding-left:17px;color:#33465c;font-size:14px}
+  .phase li{margin:5px 0}
+  .note{margin:22px 0 0;padding:16px 18px;background:var(--wash);border-left:3px solid var(--accent);
+    color:#33465c;font-size:14.5px}
+  /* Background */
+  .bg{display:grid;grid-template-columns:150px 1fr;gap:10px 28px;font-size:14.5px}
+  .bg .when{color:var(--slate);font-size:13px;padding-top:2px;white-space:nowrap}
+  .bg .what{padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .bg .what:last-child{border-bottom:none}
+  .bg h3{display:inline;font-size:15px;color:var(--navy);font-weight:650}
+  .bg p{display:inline;color:#33465c}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-size:12px;color:var(--faint);letter-spacing:.04em}
+  @media(max-width:760px){
+    .page{margin:0;padding:34px 22px 36px;box-shadow:none}
+    h1{font-size:31px}
+    .metrics{grid-template-columns:1fr 1fr;gap:20px 0}
+    .metric:nth-child(3){border-left:none;padding-left:0}
+    .case{grid-template-columns:1fr;gap:14px}
+    .plan{grid-template-columns:1fr}
+    .phase + .phase{border-left:none;padding-left:0;border-top:1px solid var(--line);margin-top:14px}
+    .bg{grid-template-columns:1fr;gap:2px}
+    td:first-child{width:42%}
+  }
+  @media print{
+    body{background:#fff;font-size:13.5px}
+    .page{box-shadow:none;margin:0;max-width:none;padding:36px 44px}
+    section{margin-top:32px}
+    .case,.phase,.metric{break-inside:avoid}
+    @page{margin:14mm}
+  }
+</style></head>
+<body><main class="page">
+<div class="topline"><span class="doc">Portfolio — Client Account Manager, Tech Team, Tokyo</span><span class="date">December 2026</span></div>
+<h1>Wei-Chieh (Jill) Hsu</h1>
+<p class="role">Advertiser growth on <strong>X</strong> — trusted advisor to enterprise brands and agencies in Japan.</p>
+<p class="summary">Client account manager with 10+ years managing digital marketing programs for enterprise advertisers and their agencies across Amazon Japan, Meta, and global media agencies in Tokyo, Taipei, and Paris. Based in Tokyo, fluent in Japanese and English, native Mandarin. Client names are anonymised below; results are shown as percentages and multiples.</p>
+<div class="facts"><span><b>Base</b>&nbsp; Tokyo, Japan</span><span><b>Education</b>&nbsp; HEC Paris, MSc Marketing</span><span><b>Languages</b>&nbsp; Mandarin (native) · English · Japanese (JLPT N1)</span></div>
+<section><div class="sec-head"><span class="sec-no">01</span><h2>Impact at a Glance</h2></div><div class="metrics"><div class="metric"><div class="v">>1,500%</div><div class="k">Investment growth rebuilt for a global streaming platform from a paused account</div></div><div class="metric"><div class="v">4&times;</div><div class="k">Brand portfolio expansion for a global FMCG advertiser, spot to always-on</div></div><div class="metric"><div class="v">+31% YoY</div><div class="k">Growth across directly supported Tier-1 agency accounts</div></div><div class="metric"><div class="v">+43%</div><div class="k">Advertiser adoption for a new product rollout led in Japan</div></div></div></section>
+<section><div class="sec-head"><span class="sec-no">02</span><h2>Fit for This Role</h2></div>
+<table><tr><th>What the role needs</th><th>What I bring</th></tr><tr><td>Fortune 500 advertiser &amp; agency partnerships</td><td>Main strategic contact for enterprise advertisers and Tier-1 agency partners in Japan.</td></tr><tr><td>Campaign execution, optimisation &amp; analysis</td><td>Full-funnel program management with platform tools, dashboards, and data science collaboration.</td></tr><tr><td>Translating objectives into measurable results</td><td>Measurement-first diagnosis; tested optimisation delivering up to +10% ROAS.</td></tr><tr><td>Product consultation &amp; adoption</td><td>Led a new advertising product's Japan rollout from closed beta to GA, +43% advertiser adoption.</td></tr><tr><td>Issue resolution &amp; process improvement</td><td>End-to-end escalation ownership, including a critical measurement issue resolved within a day.</td></tr><tr><td>Mentoring in a growing team</td><td>Structured onboarding that brought a new regional team to independent client support in about three months.</td></tr></table></section>
+<section><div class="sec-head"><span class="sec-no">03</span><h2>Selected Cases</h2></div><article class="case"><div class="case-meta"><div class="sector">CPG · Portfolio Expansion</div><div class="focus">Global FMCG advertiser via a Tier-1 agency</div>
+        <div class="outcome"><div class="v">4&times; brands</div><div class="k">Portfolio expansion; agency accounts +31% YoY</div></div></div>
+        <div><h3>Prove with one, scale to many</h3><p><span class="lab">Challenge</span>Spot, occasional activation across a small brand set, with a knowledge gap inside the agency account team.</p><p><span class="lab">Action</span>Joined the weekly account-team cadence, piloted new offerings with a single brand, proved incremental value, then scaled the playbook brand by brand into an always-on programme.</p></div></article><article class="case"><div class="case-meta"><div class="sector">Streaming · Turnaround</div><div class="focus">Global streaming platform, Japan market</div>
+        <div class="outcome"><div class="v">&gt;1,500%</div><div class="k">Investment growth over two years, from a paused account</div></div></div>
+        <div><h3>From paused account to strategic growth partner</h3><p><span class="lab">Challenge</span>Investment had stalled and trust in the numbers was low; reported CPA ran at roughly 7.5&times; the target.</p><p><span class="lab">Action</span>Diagnosed the gap as a measurement problem rather than a product problem, rebuilt the measurement and execution foundation, and reset the joint growth plan with senior stakeholders.</p></div></article><article class="case"><div class="case-meta"><div class="sector">Consumer Brands · Adoption</div><div class="focus">Cross-border electronics &amp; home-appliance brands, Japan</div>
+        <div class="outcome"><div class="v">+17%</div><div class="k">Growth for a leading home-appliance brand after new-offering adoption</div></div></div>
+        <div><h3>Introducing new offerings in an unfamiliar market</h3><p><span class="lab">Challenge</span>Cross-border brands entering Japan needed a credible reason to adopt unfamiliar offerings.</p><p><span class="lab">Action</span>Built localised value propositions, ran structured pilots, and converted early wins into repeatable partner playbooks.</p></div></article><article class="case"><div class="case-meta"><div class="sector">Data &amp; AI · Optimisation</div><div class="focus">Data science collaboration, agency portfolio</div>
+        <div class="outcome"><div class="v">Up to +10%</div><div class="k">ROAS improvement from tested optimisation recommendations</div></div></div>
+        <div><h3>Turning large datasets into partner decisions</h3><p><span class="lab">Challenge</span>Unstable delivery and efficiency that standard optimisation could not explain.</p><p><span class="lab">Action</span>Partnered with data scientists to deep-dive delivery and optimisation logic, translated findings into partner-ready recommendations, and applied AI-assisted analysis to surface next actions.</p></div></article><article class="case"><div class="case-meta"><div class="sector">Mobile App · Escalation</div><div class="focus">Mobile app advertiser via a Tier-1 agency</div>
+        <div class="outcome"><div class="v">Same day</div><div class="k">Critical issue resolved end to end, delivery protected</div></div></div>
+        <div><h3>Critical measurement issue, resolved within a day</h3><p><span class="lab">Challenge</span>A data-sharing issue with a measurement partner threatened campaign delivery and partner confidence.</p><p><span class="lab">Action</span>Owned the issue end to end, coordinated product and measurement stakeholders, and kept the partner updated through to resolution.</p></div></article></section>
+<section><div class="sec-head"><span class="sec-no">04</span><h2>First 90 Days</h2></div>
+<div class="plan">
+<div class="phase"><div class="when">Days 1–30</div><h3>Listen &amp; diagnose</h3><ul><li>Meet partners, agencies, and internal stakeholders</li><li>Map portfolio performance, gaps, and targets</li><li>Learn the platform's products, pricing, and measurement</li></ul></div>
+<div class="phase"><div class="when">Days 31–60</div><h3>Prove</h3><ul><li>Co-develop growth plans with priority partners</li><li>Pilot one high-confidence opportunity per segment</li><li>Set shared KPIs and a business-review cadence</li></ul></div>
+<div class="phase"><div class="when">Days 61–90</div><h3>Scale</h3><ul><li>Roll proven pilots across the portfolio</li><li>Turn wins into playbooks for the wider team</li><li>Report against targets with clear next steps</li></ul></div>
+</div><p class="note">I have spent the last decade on the platform and agency side of social and programmatic advertising in Japan. What I would bring to X's Tech Team is enterprise account discipline, measurement credibility with senior decision-makers, and Japanese-market fluency — in Japanese, English, and Mandarin.</p></section>
+<section><div class="sec-head"><span class="sec-no">05</span><h2>Background</h2></div><div class="bg">
+<div class="when">2022 — Present</div><div class="what"><h3>Amazon Japan — Senior Programmatic Solutions Consultant.</h3> <p>Strategic account management across streaming, FMCG, and cross-border consumer brands; new-product adoption, trader enablement, and mentoring for a regional consultant team.</p></div>
+<div class="when">2021</div><div class="what"><h3>Meta — Client Solutions Manager.</h3> <p>Consultative account strategy and executive workshops for major advertisers.</p></div>
+<div class="when">Earlier</div><div class="what"><h3>Global media agencies.</h3> <p>Agency-side digital marketing across Taipei and Paris for enterprise clients.</p></div>
+<div class="when">Education</div><div class="what"><h3>HEC Paris — MSc Marketing.</h3> <p>Native Mandarin, fluent English, Japanese JLPT N1.</p></div>
+</div></section>
+<footer><span>Wei-Chieh (Jill) Hsu · Portfolio for X Client Account Manager, Tech Team (Tokyo)</span><span>Contact via application / LinkedIn</span></footer>
+</main></body></html>
