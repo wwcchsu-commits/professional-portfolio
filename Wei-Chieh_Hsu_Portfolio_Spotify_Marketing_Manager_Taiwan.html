@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wei-Chieh (Jill) Hsu — Portfolio | Spotify Marketing Manager, Taiwan</title>
+<style>
+  :root{
+    --navy:#102a43; --navy-2:#1b3a5c; --ink:#1c2b3a; --body:#33465c;
+    --slate:#5a6b7c; --faint:#8a99a8; --line:#dde4ec; --line-dark:#b9c6d4;
+    --paper:#ffffff; --wash:#f6f8fa; --wash-2:#eef3f7;
+    --accent:#0e7c7b; --accent-soft:#e6f2f2;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:#e9edf2;color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang TC","Microsoft JhengHei",sans-serif;
+    font-size:15.5px;line-height:1.65}
+  .page{max-width:900px;margin:32px auto 56px;background:var(--paper);
+    box-shadow:0 1px 3px rgba(16,42,67,.08),0 16px 48px rgba(16,42,67,.12);
+    padding:56px 64px 44px}
+  /* ---------- Header ---------- */
+  .topline{display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+    border-bottom:2px solid var(--navy);padding-bottom:14px}
+  .topline .doc{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--navy);font-weight:700}
+  h1{font-family:Georgia,"Times New Roman","Songti TC",serif;font-weight:500;
+    font-size:42px;line-height:1.12;color:var(--navy);margin:30px 0 0;letter-spacing:.01em}
+  .title{font-size:17px;font-weight:650;color:var(--accent);margin:10px 0 0;letter-spacing:.01em}
+  .profile-label{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin:28px 0 0}
+  .summary{margin:8px 0 0;max-width:47em;color:var(--body)}
+  .summary strong{color:var(--navy)}
+  .toolkit{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+  .toolkit li{font-size:12.5px;font-weight:650;color:var(--navy-2);
+    background:var(--wash-2);border:1px solid var(--line);border-radius:999px;padding:5px 13px}
+  /* ---------- Sections ---------- */
+  section{margin-top:48px}
+  .sec-head{border-bottom:1px solid var(--line-dark);padding-bottom:9px;margin-bottom:22px}
+  h2{display:flex;align-items:center;gap:12px;
+    font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin:0}
+  h2::before{content:"";flex:none;width:28px;height:2px;background:var(--accent)}
+  /* ---------- Case results: keyword first, number in detail ---------- */
+  .case-results{flex:none;max-width:320px;display:grid;gap:10px}
+  .case-result{background:var(--wash);border:1px solid var(--line);border-top:3px solid var(--navy);
+    border-radius:8px;padding:13px 16px}
+  .case-result h4{font-size:14.5px;line-height:1.4;font-weight:750;color:var(--navy);margin:0}
+  .case-result p{font-size:12.5px;color:var(--slate);margin:6px 0 0;line-height:1.6}
+  .case-result p strong{color:var(--navy);font-size:13px}
+  /* ---------- Fit table ---------- */
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th{text-align:left;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--faint);font-weight:700;padding:0 18px 10px 14px;
+    border-bottom:1px solid var(--line-dark)}
+  td{vertical-align:top;padding:14px 18px 14px 14px;border-bottom:1px solid var(--line);color:var(--body)}
+  td:first-child{width:31%;font-weight:700;color:var(--navy)}
+  tbody tr:nth-child(even){background:var(--wash)}
+  tbody tr:hover{background:var(--accent-soft)}
+  tbody tr:last-child td{border-bottom:none}
+  td strong{color:var(--navy)}
+  /* ---------- Case cards ---------- */
+  .case{border:1px solid var(--line);border-radius:10px;padding:26px 28px 22px;margin-bottom:18px}
+  .case:last-child{margin-bottom:0}
+  .case-top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;
+    padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
+  .case-meta .sector{font-size:11px;font-weight:700;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--accent)}
+  .case h3{font-size:19px;line-height:1.35;color:var(--navy);margin:6px 0 4px;font-weight:700}
+  .case-meta .focus{font-size:13px;color:var(--slate)}
+  .case-meta .role{font-size:13px;color:var(--slate);margin-top:2px}
+  .case-meta .role strong{color:var(--navy);font-weight:700}
+  .sar{display:grid;grid-template-columns:104px 1fr;gap:8px 20px}
+  .sar .lab{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--faint);padding-top:4px}
+  .sar p{margin:0;color:var(--body)}
+  .sar .result p{color:var(--ink)}
+  .sar strong{color:var(--navy)}
+  /* ---------- Background ---------- */
+  .bg{display:grid;grid-template-columns:170px 1fr;gap:0 28px;font-size:14.5px}
+  .bg .when{color:var(--slate);font-size:13px;padding:14px 0;white-space:nowrap;
+    border-bottom:1px solid var(--line)}
+  .bg .what{padding:14px 0;border-bottom:1px solid var(--line);color:var(--body)}
+  .bg .when:last-of-type,.bg .what:last-child{border-bottom:none}
+  .bg h3{display:inline;font-size:15px;color:var(--navy);font-weight:700}
+  .note{margin:26px 0 0;padding:18px 20px;background:var(--wash);
+    border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+    color:var(--body);font-size:14.5px}
+  .note strong{color:var(--navy)}
+  .note p{margin:0 0 10px}
+  .note p:last-child{margin-bottom:0}
+  footer{margin-top:52px;padding-top:16px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-size:12px;color:var(--faint);letter-spacing:.04em}
+  /* ---------- Responsive ---------- */
+  @media(max-width:760px){
+    .page{margin:0;padding:36px 22px 36px;box-shadow:none}
+    h1{font-size:32px}
+    .case-results{max-width:none;width:100%}
+    .case{padding:22px 20px 18px}
+    .case-top{flex-direction:column;gap:14px}
+    .sar{grid-template-columns:1fr;gap:2px}
+    .sar .lab{padding-top:12px}
+    .bg{grid-template-columns:1fr}
+    .bg .when{padding:14px 0 0;border-bottom:none}
+    .bg .what{padding-top:2px}
+    td:first-child{width:38%}
+    th,td{padding-left:10px;padding-right:10px}
+  }
+  /* ---------- Print ---------- */
+  @media print{
+    body{background:#fff;font-size:13px}
+    .page{box-shadow:none;margin:0;max-width:none;padding:24px 8px}
+    section{margin-top:34px}
+    .case,.note,tr{break-inside:avoid}
+    tbody tr:hover{background:transparent}
+    @page{margin:14mm}
+  }
+</style>
+</head>
+<body><div class="page">
+
+<header>
+  <div class="topline"><span class="doc">Portfolio</span></div>
+  <h1>Wei-Chieh (Jill) Hsu</h1>
+  <p class="title">Marketing &amp; Growth Leader — Consumer Acquisition, Streaming &amp; App Growth</p>
+  <p class="profile-label">Profile</p>
+  <p class="summary"><strong>Marketing and growth leader with 10+ years</strong> across Amazon Japan, Meta, and global media agencies in Tokyo, Taipei, and Paris, building consumer acquisition and engagement campaigns for streaming, FMCG, and app brands. Integrated campaign leadership judged on <strong>funnel outcomes, not activity</strong>. Native Mandarin speaker from Taipei, returning to Taipei after a decade in Tokyo.</p>
+  <ul class="toolkit">
+    <li>Consumer acquisition &amp; funnel strategy</li>
+    <li>Paid media / channel / budget strategy</li>
+    <li>Creative strategy &amp; testing</li>
+    <li>Product marketing &amp; GTM localisation</li>
+    <li>Campaign measurement &amp; incrementality</li>
+  </ul>
+</header>
+
+
+<section>
+  <div class="sec-head"><h2>Areas of Expertise</h2></div>
+  <table>
+    <thead><tr><th>Expertise</th><th>Scope &amp; Method</th></tr></thead>
+    <tbody>
+    <tr><td>Consumer acquisition &amp; funnel strategy</td>
+      <td>Always-on and seasonal campaign strategy across digital, social, video, and retail media, judged on acquisition, engagement, and conversion.</td></tr>
+    <tr><td>Free-to-paid funnel growth</td>
+      <td>Funnel diagnosis, audience / creative / channel strategy resets, and stakeholder alignment on one source of truth for funnel performance.</td></tr>
+    <tr><td>Paid media, channel, and budget strategy</td>
+      <td>Channel mix, budget allocation, and flighting across always-on and seasonal campaigns; prove with one brand, then codify and scale.</td></tr>
+    <tr><td>Creative strategy &amp; cultural fluency</td>
+      <td>Creative briefs, asset-testing priorities, and message–market fit across formats — grounded in first-hand reading of Taiwan's cultural calendar.</td></tr>
+    <tr><td>Product marketing &amp; localisation</td>
+      <td>Positioning, local proof points, partner enablement, and roadmap feedback; representing the local market inside regional and global planning.</td></tr>
+    <tr><td>Campaign measurement and incrementality</td>
+      <td>Optimisation test design and readouts (<strong>up to +10% ROAS</strong>) translated into budget and channel decisions; fix measurement before scaling.</td></tr>
+    <tr><td>Cross-functional &amp; cross-cultural partnership</td>
+      <td>Partnership with product, engineering, data science, and regional teams; connective layer across Mandarin-, English-, and Japanese-speaking teams.</td></tr>
+    <tr><td>Mentoring &amp; partner enablement</td>
+      <td>Onboarding curricula, playbooks, and ongoing coaching on campaign strategy and execution quality — extensive mentoring of juniors, without formal direct reports.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <div class="sec-head"><h2>Highlights of Work</h2></div>
+
+  <article class="case">
+    <div class="case-top">
+      <div class="case-meta">
+        <div class="sector">Streaming · Consumer acquisition</div>
+        <h3>Diagnosing the funnel before scaling spend</h3>
+        <div class="focus">Funnel strategy turnaround, Japan</div>
+        <div class="role"><strong>Role:</strong> Growth lead, partnered with platform and advertiser teams</div>
+      </div>
+      <div class="case-results">
+        <div class="case-result"><h4>Streaming acquisition growth</h4><p><strong>&gt;1,500% growth over two years</strong>, rebuilding a global streaming platform's acquisition marketing from a paused account</p></div>
+      </div>
+    </div>
+    <div class="sar">
+      <span class="lab">Challenge</span>
+      <p>A global streaming platform had paused acquisition marketing after reported acquisition costs ran far above target; stakeholders doubted the channel itself.</p>
+      <span class="lab">Approach</span>
+      <p>Partnered as <strong>growth lead</strong> and diagnosed the gap as <strong>measurement misalignment plus creative-delivery and audience-coverage gaps</strong> rather than weak demand. Reset the campaign strategy — audience, creative, channel — and aligned senior stakeholders on <strong>one source of truth</strong> for funnel performance.</p>
+      <span class="lab">Impact</span>
+      <p class="result">Acquisition marketing resumed and grew <strong>more than 1,500% over two years</strong>, from rescue to sustained growth partnership. The same discipline — trust the funnel data, then scale — is how I would grow Spotify's free listener base toward Premium consideration.</p>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="case-top">
+      <div class="case-meta">
+        <div class="sector">FMCG · Paid media &amp; channel strategy</div>
+        <h3>Prove with one, scale to many</h3>
+        <div class="focus">Brand portfolio expansion, Japan</div>
+        <div class="role"><strong>Role:</strong> Campaign and channel strategy lead</div>
+      </div>
+      <div class="case-results">
+        <div class="case-result"><h4>Brand portfolio expansion</h4><p><strong>4x expansion, 3 to 12 brands</strong>, spot to always-on, for a global FMCG advertiser</p></div>
+        <div class="case-result"><h4>Portfolio growth</h4><p><strong>+31% year over year</strong> across the directly supported portfolio</p></div>
+      </div>
+    </div>
+    <div class="sar">
+      <span class="lab">Challenge</span>
+      <p>A global FMCG advertiser ran only spot activity, with no always-on commitment across its brand portfolio.</p>
+      <span class="lab">Approach</span>
+      <p>Built a <strong>measurable proof case</strong> on the first brands — channel mix, budget allocation, and flighting across always-on and seasonal campaigns, with creative briefs and asset testing to find message–market fit — then <strong>codified it into a playbook</strong> and replicated it across the portfolio.</p>
+      <span class="lab">Impact</span>
+      <p class="result">Portfolio expanded <strong>4x (3 to 12 brands)</strong> from spot to always-on; directly supported portfolio grew <strong>+31% year over year</strong>.</p>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="case-top">
+      <div class="case-meta">
+        <div class="sector">Product marketing · GTM localisation</div>
+        <h3>Launching with positioning and proof points, not pressure</h3>
+        <div class="focus">AI-enabled product, Japan rollout</div>
+        <div class="role"><strong>Role:</strong> Go-to-market localisation lead</div>
+      </div>
+      <div class="case-results">
+        <div class="case-result"><h4>Product adoption</h4><p><strong>+43% adoption</strong> from a new AI-enabled product's Japan go-to-market rollout, closed beta to GA</p></div>
+        <div class="case-result"><h4>Recommendation adoption</h4><p><strong>60–80% sustained vs. a 14% worldwide average</strong>, referenced as a global blueprint</p></div>
+      </div>
+    </div>
+    <div class="sar">
+      <span class="lab">Challenge</span>
+      <p>A new AI-enabled product needed Japan adoption from closed beta to general availability, inside a global rollout framework.</p>
+      <span class="lab">Approach</span>
+      <p>Led <strong>go-to-market localisation</strong>: positioning, local proof points, partner enablement, and roadmap feedback to the global product team, with campaign measurement and incrementality tests guiding budget and channel decisions.</p>
+      <span class="lab">Impact</span>
+      <p class="result">Contributed to <strong>+43% adoption</strong>; a related recommendation operating model sustained <strong>60–80% adoption versus a 14% worldwide average</strong> and was referenced as a global blueprint.</p>
+    </div>
+  </article>
+</section>
+
+
+<section>
+  <div class="sec-head"><h2>Career History</h2></div>
+  <div class="bg">
+    <div class="when">2022–present · Tokyo</div>
+    <div class="what"><h3>Amazon Japan</h3> — Senior Programmatic Solutions Consultant</div>
+    <div class="when">2021 · Taipei</div>
+    <div class="what"><h3>Meta</h3> — Client Solutions Manager</div>
+    <div class="when">2014–2021 · Taipei / Paris</div>
+    <div class="what"><h3>Global media agencies</h3> — Senior Digital Marketing Consultant; Senior Advertising Planner</div>
+  </div>
+  <div class="note">
+    <p><strong>Leadership &amp; fit:</strong> my background is on the platform, agency, and advertiser side rather than in-house consumer brand marketing, so hands-on creative social content production and music-industry relationships are strengths I would build with the Music and Communications teams rather than claim today, and I have not held a formal line-management role with direct reports.</p>
+    <p>My leadership evidence is <strong>extensive mentoring of juniors</strong> — onboarding five new media traders to independent campaign ownership, building a regional team's onboarding curriculum and mentoring it to independence, and playbooks that made other teams successful. What transfers directly is integrated campaign leadership measured on funnel outcomes, audience insight turned into locally relevant ideas, and close cross-functional partnership — now applied to helping Spotify become one of Taiwan's most talked-about brands, locally rooted and regionally connected.</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><h2>Education &amp; Languages</h2></div>
+  <div class="bg">
+    <div class="when">Education</div>
+    <div class="what"><h3>HEC Paris</h3> — MSc in Marketing · <strong>National Taiwan University</strong> — BA in Japanese · exchange at Sophia University, Tokyo</div>
+    <div class="when">Languages</div>
+    <div class="what">Mandarin (native) · English (fluent) · Japanese (JLPT N1)</div>
+  </div>
+</section>
+
+<footer>
+  <span>Wei-Chieh (Jill) Hsu — Portfolio</span>
+</footer>
+
+</div></body></html>
